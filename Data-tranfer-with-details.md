@@ -8,7 +8,9 @@
 
 4) json for IC-Lib -> first connect with cluster (init 40880 port) then send (40701 port) -> must be processing to v2x, logic, HMI, but now it repack to json again -> cloudhub -> json for cloud -> mqtt -> encode -> cloud
 
-**Input format to xlgyrod**
+**Filling output data from xlgyrod**
+src/sbc-car/src/logger/xlgyro_data_processor.h
+
 ```
 #define XLGYRO_TRAILER_SIZE                 (4)
 #define XLGYRO_TRAILER_VALUE                (0xA5)
@@ -44,7 +46,7 @@ typedef struct XLGYRO_PACKET_STRUCT
     uint8_t trailer[XLGYRO_TRAILER_SIZE];
 } XLGYRO_PACKET_S;
 ```
-**Filling output data from xlgyrod**
+Sending function:
 ```
 static void xlGyroSendData(XLGYRO_DATA_S *pData, bool isObstacle)
     {
