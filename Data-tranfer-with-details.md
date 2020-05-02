@@ -8,6 +8,10 @@
 
 4) json for IC-Lib -> first connect with cluster (init 40880 port) then send (40701 port) -> must be processing to v2x, logic, HMI, but now it repack to json again -> cloudhub -> json for cloud -> mqtt -> encode -> cloud
 
+**Input to xlgyrod from GLStarterKit**
+
+![](https://photos.app.goo.gl/oE445VYYT4AsGMqi8)
+
 **Filling output data from xlgyrod**
 src/sbc-car/src/logger/xlgyro_data_processor.h
 
