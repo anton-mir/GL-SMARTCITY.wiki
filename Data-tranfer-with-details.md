@@ -10,7 +10,7 @@
 
 **Input to xlgyrod from GLStarterKit**
 
-![](https://photos.app.goo.gl/oE445VYYT4AsGMqi8)
+![](https://photos.google.com/share/AF1QipPUc2QdgVIjYENVGFVbdAwdziDIfiJCVLdUo5otZketNUGYASKnSfL8BTFA89t8Jw/photo/AF1QipOKaYai5z36ZDDUfoiE9rl7dIa6Mhzwgld536rI?key=bzY2VENIc2x1LXk1Q2drOEZvT2J2YUlPS3U4V0tB)
 
 **Filling output data from xlgyrod**
 src/sbc-car/src/logger/xlgyro_data_processor.h
