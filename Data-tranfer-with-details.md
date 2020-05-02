@@ -34,6 +34,13 @@ struct
     } bufs
 ```
 а поле readySamplesNum показывает сколько семплов в пакете
+```
+typedef struct RAW_DATA_STRUCT
+{
+    int16_t rawData[E_AXIS_COUNT];
+} RAW_DATA_S;
+```
+E_AXIS_COUNT is 3
 
 **Filling output data from xlgyrod**
 src/sbc-car/src/logger/xlgyro_data_processor.h
