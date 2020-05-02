@@ -9,8 +9,31 @@
 4) json for IC-Lib -> first connect with cluster (init 40880 port) then send (40701 port) -> must be processing to v2x, logic, HMI, but now it repack to json again -> cloudhub -> json for cloud -> mqtt -> encode -> cloud
 
 **Input to xlgyrod from GLStarterKit**
+```
+typedef struct __attribute__((packed, aligned(1))) DATA_PACKET_STRUCT
+{
+    uint16_t preambule1;
+    uint16_t preambule2;
+    uint16_t readySamplesNum;
+    struct
+    {
+        RAW_DATA_S aValue;
+        RAW_DATA_S gValue;
+    } bufs[DATA_BUF_SIZE];
+} DATA_PACKET_S;
+```
+Рома Пискун:
+вот такую структурку отправляет стартеркит
 
-![](https://photos.google.com/share/AF1QipPUc2QdgVIjYENVGFVbdAwdziDIfiJCVLdUo5otZketNUGYASKnSfL8BTFA89t8Jw/photo/AF1QipOKaYai5z36ZDDUfoiE9rl7dIa6Mhzwgld536rI?key=bzY2VENIc2x1LXk1Q2drOEZvT2J2YUlPS3U4V0tB)
+в одном пакете от борды может содержаться несколько таких вот структурок
+```
+struct
+    {
+        RAW_DATA_S aValue;
+        RAW_DATA_S gValue;
+    } bufs
+```
+а поле readySamplesNum показывает сколько семплов в пакете
 
 **Filling output data from xlgyrod**
 src/sbc-car/src/logger/xlgyro_data_processor.h
