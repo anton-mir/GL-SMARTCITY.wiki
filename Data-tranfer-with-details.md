@@ -120,6 +120,6 @@ To change json message you have to change code in following files in following p
 /sbc-platform/src/sbc-car/src/logger/sender.h - declaration of "generate_json" function
 /sbc-platform/src/IC-Lib/libcluster/cluster.cpp - definition of "state_parse" function and cluster_state struct
 ``````
-Json message has to include:
+Obligatory arguments of json message:
  - "state" argument
  - "type" argument
